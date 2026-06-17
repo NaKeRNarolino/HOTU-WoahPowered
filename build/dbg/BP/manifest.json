@@ -1,0 +1,55 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "authors": [
+      "NaKeR"
+    ]
+  },
+  "header": {
+    "name": "Heart of the Universe (EWP)",
+    "description": "Experimental Woah powered version of the pack",
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ],
+    "uuid": "ced13339-46fb-45ee-9912-2b7af1c4799a",
+    "version": [
+      0,
+      3,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2edc77e3-a56e-4412-8ebf-47b9d3057c16",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "be944ae8-0077-4280-9563-31f615a36b32",
+      "entry": "scripts/main.js",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "beta"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "beta"
+    }
+  ]
+}

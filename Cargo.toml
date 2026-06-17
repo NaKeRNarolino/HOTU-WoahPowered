@@ -1,0 +1,7 @@
+[package]
+name = "HOTU-WoahPowered"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+woah = { path = "/home/nakernarolino/RustroverProjects/woah" }

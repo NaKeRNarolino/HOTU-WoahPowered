@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "metadata": {
+    "authors": [
+      "NaKeR"
+    ]
+  },
+  "header": {
+    "name": "Heart of the Universe (EWP)",
+    "description": "Experimental Woah powered version of the pack",
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ],
+    "uuid": "323881b3-3e70-49af-95cf-769407cb1a53",
+    "version": [
+      0,
+      3,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "cad1e217-34a7-404c-bc77-d47b71cdfd9c",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
